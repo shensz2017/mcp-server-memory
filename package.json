@@ -5,6 +5,10 @@
   "license": "MIT",
   "author": "Quan Le (Kwan96)",
   "homepage": "https://github.com/kwanLeeFrmVi/mcp-server-memory",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kwanLeeFrmVi/mcp-server-memory.git"
+  },
   "bugs": "https://github.com/kwanLeeFrmVi/mcp-server-memory/issues",
   "type": "module",
   "bin": {
